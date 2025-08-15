@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+  
+  <header class="flex justify-between items-center px-6 py-4 bg-gray-800">
+    <h1 class="text-xl font-bold">Portfolio</h1>
+    <nav class="space-x-6 hidden md:flex">
+      <a href="#" class="hover:text-cyan-400">Home</a>
+      <a href="#services" class="hover:text-cyan-400">Services</a>
+      <a href="#projects" class="hover:text-cyan-400">Projects</a>
+      <a href="#contact" class="hover:text-cyan-400">Contact</a>
+    </nav>
+    <button class="md:hidden text-cyan-400">☰</button>
+  </header>
+
+  
+  <section class="flex flex-col md:flex-row items-center justify-between px-8 py-16 max-w-6xl mx-auto">
+    <div>
+      <h2 class="text-3xl md:text-5xl font-bold">Hello I'm <br><span class="text-cyan-400">John Kendric</span></h2>
+      <p class="mt-4 text-gray-300">And I’m a <span class="text-cyan-400">Frontend Developer</span></p>
+      <button class="mt-6 px-6 py-3 bg-cyan-500 rounded-full hover:bg-cyan-600">Hire Me</button>
+    </div>
+    <div class="mt-10 md:mt-0">
+      <img src="./1d68639bfc06c716426b7e4ff485c1692da1b78c (2).png" alt="profile" class="rounded-lg shadow-lg  border-cyan-500">
+    </div>
+  </section>
+
+  
+  <section id="services" class="px-8 py-16 bg-gray-800">
+    <h2 class="text-center text-3xl font-bold mb-10">Our <span class="text-cyan-400">Services</span></h2>
+    <div class="grid gap-8 md:grid-cols-3 max-w-6xl mx-auto">
+      <div class="bg-gray-900 p-6 rounded-lg shadow hover:shadow-cyan-400/50 transition">
+        <h3 class="text-xl font-semibold mb-2">Web Development</h3>
+        <p class="text-gray-400">Modern and responsive websites.</p>
+      </div>
+      <div class="bg-gray-900 p-6 rounded-lg shadow hover:shadow-cyan-400/50 transition">
+        <h3 class="text-xl font-semibold mb-2">Graphic Design</h3>
+        <p class="text-gray-400">Creative UI/UX design solutions.</p>
+      </div>
+      <div class="bg-gray-900 p-6 rounded-lg shadow hover:shadow-cyan-400/50 transition">
+        <h3 class="text-xl font-semibold mb-2">Digital Marketing</h3>
+        <p class="text-gray-400">Boost your business online.</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="projects" class="px-8 py-16">
+    <h2 class="text-center text-3xl font-bold mb-10">Latest <span class="text-cyan-400">Projects</span></h2>
+    <div class="grid gap-6 md:grid-cols-3 max-w-6xl mx-auto">
+      <img src="./lee-campbell-106610-unsplash.jpg.svg" alt="project" class="rounded-lg shadow-lg">
+      <img src="./lee-campbell-106610-unsplash.jpg.svg" alt="project" class="rounded-lg shadow-lg">
+      <img src="./lee-campbell-106610-unsplash.jpg.svg" alt="project" class="rounded-lg shadow-lg">
+      <img src="./lee-campbell-106610-unsplash.jpg.svg" alt="project" class="rounded-lg shadow-lg">
+      <img src="./lee-campbell-106610-unsplash.jpg.svg" alt="project" class="rounded-lg shadow-lg">
+      <img src="./lee-campbell-106610-unsplash.jpg.svg" alt="project" class="rounded-lg shadow-lg">
+    </div>
+  </section>
+
+  
+  <section id="contact" class="px-8 py-16 bg-gray-800">
+    <h2 class="text-center text-3xl font-bold mb-10">Contact <span class="text-cyan-400">Me!</span></h2>
+    <form class="max-w-3xl mx-auto grid gap-6">
+      <div class="grid md:grid-cols-2 gap-6">
+        <input type="text" placeholder="Name" class="p-3 rounded bg-gray-900 border border-gray-700 focus:border-cyan-400 outline-none">
+        <input type="email" placeholder="Email" class="p-3 rounded bg-gray-900 border border-gray-700 focus:border-cyan-400 outline-none">
+      </div>
+      <textarea rows="5" placeholder="Message" class="p-3 rounded bg-gray-900 border border-gray-700 focus:border-cyan-400 outline-none"></textarea>
+      <button class="px-6 py-3 bg-cyan-500 rounded-full hover:bg-cyan-600">Send Message</button>
+    </form>
+  </section>
+
+
+  <footer class="py-6 text-center text-gray-400 text-sm bg-gray-900">
+    © 2025 John Kendric. All rights reserved.
+  </footer>
+
+</body>
+</html>
